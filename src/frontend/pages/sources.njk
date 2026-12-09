@@ -12,7 +12,8 @@ menu:
 <div class="container my-5 text-center">
   <h1>🔗 Sources</h1>
     {% for item in sources.data %}
-        <p><strong>{{ item.name }}</strong> - <a href="{{ item.link }}">{{ item.link }}</a> (📜 {{ item.license }})</p>
+        <p><strong>{{ item.name }}</strong> - <a href="{{ item.link }}">{{ item.link }}</a> (📜 {{ item.license }} / {{ item.author}})</p>
     {% endfor %}
+    <small>Last modified: {{ sources.lastModified | prettyDate('dd.mm.yyyy') }}</small>
 </div>
 

@@ -2,9 +2,10 @@
   "data": [
     {
       "name": "Logo Berlin",
+      "license": "gemeinfrei",
       "link": "https://de.wikipedia.org/wiki/Berlin#/media/Datei:DEU_Berlin_COA.svg",
-      "license": "gemeinfrei"
+      "author": "wikimedia"
     }
-
-  ]
+  ],
+  "lastModified": "2026-12-09T21:24:55.409Z"
 }

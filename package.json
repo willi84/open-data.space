@@ -80,6 +80,7 @@
     "@robert.tools/eleventy-filter-svg": "^1.0.1",
     "@robert.tools/eleventy-filter-translate": "^1.0.0",
     "@robert.tools/eleventy-shortcodes-script-style": "^1.0.0",
+    "@robert.tools/google": "^2.0.1",
     "@robert.tools/health": "^1.0.0",
     "@robert.tools/linter-jsdoc-format": "^1.0.0",
     "@robert.tools/molecule-button-link": "^1.0.2",
