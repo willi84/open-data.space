@@ -1,0 +1,25 @@
+---
+
+layout: base.template.njk
+title: Berlin at open-data.space
+navigation: true
+footer: true
+menu:
+  label: Berlin
+  emoji: 📝
+  order: 2
+---
+<div class="container-fluid my-5 text-center">
+      {{
+        component("atom/image", {
+          image: main.links[0].image_before,
+          class: "foobar",
+          alt_prefix: main.logo.alt,
+          width: "30%",
+          height: "auto",
+          inline: true
+        })
+      }}
+ </div>
+
+

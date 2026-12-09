@@ -1,6 +1,6 @@
 {
-    "name": "XXX-XXX",
-    "short_name": "eleventynunjuckstemplate",
+    "name": "open-data.space",
+    "short_name": "opendataspace",
     "start_url": "/",
     "scope": "/",
     "display": "standalone",
