@@ -1,5 +1,7 @@
 # open-data.space
 
+This project checks the health of open data sources.
+
 [![Wallaby.js](https://img.shields.io/badge/wallaby.js-powered-blue.svg?style=flat&logo=github)](https://wallabyjs.com/oss/)
 
 ## 🚀 Getting Started
@@ -18,7 +20,7 @@ See here for the getting started guide: [Getting Started](./docs/getting_started
 ## 📝 Documentation
 
 - [docs](docs/index.md) - project documentation
-- [Architecture Decision Records](docs/adrs/001-adr-overview.md) - overview of
+- [Architecture Decision Records](docs/adrs/000-adr-overview.md) - overview of
    all ADRs
 - [Changelog](./CHANGELOG.md) - project changelog
 - [inspired by](docs/inspired-by.md) - list of inspirations for this project

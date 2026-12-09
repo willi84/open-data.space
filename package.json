@@ -1,6 +1,6 @@
 {
-  "name": "eleventy-nunjucks-template",
-  "version": "1.0.1",
+  "name": "open-data.space",
+  "version": "1.0.0",
   "description": "my website",
   "main": "index.html",
   "scripts": {
